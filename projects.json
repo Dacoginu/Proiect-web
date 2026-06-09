@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Go-Multiplayer-LAN",
+    "description": "Joc de Go multiplayer în rețea locală folosind arhitectură client-server TCP și interfață grafică WinForms. Implementează logica jocului, validare mutări și capturare grupuri.",
+    "language": "C#",
+    "stargazers_count": 12,
+    "forks_count": 0,
+    "html_url": "https://github.com/Dacoginu",
+    "updated_at": "2024-12-01T00:00:00Z",
+    "fork": false,
+    "source": "local"
+  },
+  {
+    "name": "Fractal-Feriga-Barnsley",
+    "description": "Afișarea fractalului Feriga Barnsley prin generarea repetată a punctelor cu formule matematice specifice. Fractalul este construit progresiv printr-un număr mare de iterații.",
+    "language": "Java",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "html_url": "https://github.com/Dacoginu",
+    "updated_at": "2024-11-01T00:00:00Z",
+    "fork": false,
+    "source": "local"
+  },
+  {
+    "name": "SmartWatch-IFM-Labz",
+    "description": "Prototip de ceas inteligent dezvoltat la Concursul IFM Labz 2025. Integrare senzori pe Arduino Nano 33 BLE cu dezvoltare firmware și validare funcționalitate hardware-software.",
+    "language": "C++",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "html_url": "https://github.com/Dacoginu",
+    "updated_at": "2025-03-01T00:00:00Z",
+    "fork": false,
+    "source": "local"
+  },
+  {
+    "name": "Website-Firma-Print",
+    "description": "Website demonstrativ pentru produse personalizate (tricouri și stickere). Implementează gestionare produse și cereri custom (CRUD), pagină de produse și coș de cumpărături.",
+    "language": "PHP",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "html_url": "https://github.com/Dacoginu",
+    "updated_at": "2024-10-01T00:00:00Z",
+    "fork": false,
+    "source": "local"
+  }
+]
